@@ -76,8 +76,8 @@
     {
       "name": "dsh-sidebar-notes",
       "description": {
-        "en": "Plain-text sticky notes in the DeepSeek Harness right Sidebar: one set per conversation, appended in creation order with the composer at the end, each note optionally carrying images you paste or pick, and a notes button in the prompt composer that stashes what you are writing into a note. Copyable in one click, opened from the Session header, with a dot on every conversation that still holds notes and the count in that row hover card.",
-        "zh": "在 DeepSeek Harness 右侧边栏记纯文本便签：每个对话一组，落在会话工作区里，便签从早到晚往下排、输入框在末尾；每条可以带粘贴或挑选进来的图片；对话输入框的工具行里有个便签按钮，一点就把正在写的文字和图片存成便签；可一键复制，会话页头有入口直接打开，有便签的对话在行首点一个圆点，悬停卡片里写明条数。"
+        "en": "Plain-text sticky notes in the DeepSeek Harness right Sidebar: one set per conversation, appended in creation order with the composer at the end, each note optionally carrying images you paste or pick. A notes panel in the prompt composer lists them, inserts one into the prompt, and stashes what you are writing. Copyable in one click, opened from the Session header, with a dot on every conversation that still holds notes and the count in that row hover card.",
+        "zh": "在 DeepSeek Harness 右侧边栏记纯文本便签：每个对话一组，落在会话工作区里，便签从早到晚往下排、输入框在末尾；每条可以带粘贴或挑选进来的图片；对话输入框的工具行里有个便签面板，可以浏览便签、点一条插进输入框、把正在写的内容暂存成便签；可一键复制，会话页头有入口直接打开，有便签的对话在行首点一个圆点，悬停卡片里写明条数。"
       },
       "author": "hm-dsh-plugins",
       "repository": {
@@ -100,12 +100,12 @@
       },
       "versions": [
         {
-          "version": "2026.11.29-3",
-          "publishTimestamp": 1795938872,
+          "version": "2026.11.29-4",
+          "publishTimestamp": 1795939555,
           "source": {
             "type": "git",
             "url": "https://github.com/hm-dsh-plugins/dsh-sidebar-notes",
-            "commit": "79bd955e8381678d3cfd3fa2722203abb316813c"
+            "commit": "4b3e56225310256684474e664a735295c4a912b9"
           }
         }
       ]
