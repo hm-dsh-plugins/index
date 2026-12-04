@@ -33,7 +33,7 @@ dsh-sidebar-notes/
 | 字段 | 要求 |
 |---|---|
 | `name` | 发布前用 `npm view <name> version` 确认未被占用 |
-| `version` | 日期版本，`yyyy-MM-dd-x` 或 `yyyy.M.d-x`，不从 `0.0.0` 起 |
+| `version` | 日期版本 `yyyy.M.d-x`，不从 `0.0.0` 起；必须是合法 semver，索引按 semver 解析 |
 | `private` | 发 npm 前删除 |
 | `license` | 与 `LICENSE` 文件一致（本仓库统一 GPLv3） |
 | `main` / `exports` | 指向 `lib/index.js`，并导出 `./client` 与 `./cordis.patch.yml` |
@@ -110,11 +110,11 @@ package.json               2.3kB
 
 ### 发一个版本
 
-1. `npm run bump` 递增版本（`yyyy-MM-dd-x` 或 `yyyy.M.d-x`，当天第几次发布，见插件 README 的「版本号」）；
+1. `npm run bump` 递增版本（`yyyy.M.d-x`，当天第几次发布，见插件 README 的「版本号」）；
 2. `npm run build`；
 3. `git add -A`（确认 `lib/` 在本次改动里）并提交；
 4. `git push && git push local`；
-5. 发 npm（可选）：`npm publish --tag latest`。连字符日期（`2026-12-05-1`）不是合法 semver，`npm publish` 会报 `Invalid version`；只有点分写法能发，且带 `-x` 时是预发布版，必须 `--tag latest`；
+5. 发 npm（可选）：`npm publish --tag latest`（`-x` 是 semver 预发布标识，不带 `--tag` 会被拒绝）；
 6. 在本索引仓库跑一次发布脚本，再提交推送：
 
 ```powershell
@@ -240,6 +240,6 @@ dsh-market 里的插件列表不是它自己维护的，而是每次打开时实
 |---|---|---|---|---|---|
 | `dsh-sidebar-notes` | 0.2.2 | 未发布 | 未提交 | 已收录 | GitHub + Forgejo |
 | `dsh-sidebar-editor` | 0.1.0 | 未发布 | 未提交 | 已收录 | GitHub + Forgejo |
-| `dsh-context-reminder` | 2026-12-05-1 | 未发布 | 未提交 | 已收录 | GitHub + Forgejo |
+| `dsh-context-reminder` | 2026.12.5-1 | 未发布 | 未提交 | 已收录 | GitHub + Forgejo |
 
 三个插件统一使用 GPLv3（`GPL-3.0-or-later`），`lib/` 随仓库提交，`github:` 与 `link:` 两种安装方式都可用。
