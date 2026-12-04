@@ -100,12 +100,12 @@
       },
       "versions": [
         {
-          "version": "2026.12.4-1",
-          "publishTimestamp": 1796321395,
+          "version": "2026.12.5-1",
+          "publishTimestamp": 1796414059,
           "source": {
             "type": "git",
             "url": "https://github.com/hm-dsh-plugins/dsh-sidebar-notes",
-            "commit": "5be5129c1b55c6e53bdf0f8e58d2923225308c87"
+            "commit": "1a95438eb0d9f9c5eb484863f733623a0c5f7cd2"
           }
         }
       ]
