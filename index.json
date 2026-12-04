@@ -138,12 +138,12 @@
       },
       "versions": [
         {
-          "version": "2026.11.28-1",
-          "publishTimestamp": 1795803595,
+          "version": "2026.12.05-1",
+          "publishTimestamp": 1796414032,
           "source": {
             "type": "git",
             "url": "https://github.com/hm-dsh-plugins/dsh-sidebar-editor",
-            "commit": "03881abe4cb3a8feaa6c072265f5f0bfe8910c40"
+            "commit": "ff54422b24b67a72a42c8ccdbf2c6eeae675cbf3"
           }
         }
       ]
