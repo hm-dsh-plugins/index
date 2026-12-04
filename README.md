@@ -37,7 +37,7 @@ dsh-sidebar-notes/
 | `private` | 发 npm 前删除 |
 | `license` | 与 `LICENSE` 文件一致（本仓库统一 GPLv3） |
 | `main` / `exports` | 指向 `lib/index.js`，并导出 `./client` 与 `./cordis.patch.yml` |
-| `files` | 含 `lib`、`cordis.patch.yml`、`README.md`、`LICENSE`，排除 `lib/**/*.map` |
+| `files` | 含 `lib`、`cordis.patch.yml`、`README.md`、`LICENSE`；`lib/**/*.map` 可排除，也可随包发布 |
 | `repository` / `keywords` | GitHub 地址与检索词 |
 | `scripts.build` | `node scripts/build.mjs` |
 | `scripts.prepack` | `npm run build`，打包前重建 `lib/` |
@@ -106,11 +106,11 @@ lib/index.js               1.7kB
 package.json               2.3kB
 ```
 
-`src/`、`scripts/`、`node_modules/` 不进包。`lib/client.js.map` 也不进：它比 bundle 本身还大（3.0 MB vs 1.6 MB），装插件的人用不到——浏览器按 `plugins/??<name>/client.js&rev=…` 加载，没有地方去取这份 map。
+`src/`、`scripts/`、`node_modules/` 不进包。`lib/client.js.map` 是否进包由插件决定：浏览器按 `plugins/??<name>/client.js&rev=…` 加载时不会请求它，排除能减小包体；随包发布则 DevTools 的 Sources 面板里能看到源码。
 
 ### 发一个版本
 
-1. `npm run bump` 递增版本（`yyyy.MM.dd-x`，当天第几次发布，见插件 README 的「版本号」）；
+1. `npm run bump` 递增版本（`yyyy.M.d-x`，当天第几次发布；月和日不补零，否则不是合法 semver，见插件 README 的「版本号」）；
 2. `npm run build`；
 3. `git add -A`（确认 `lib/` 在本次改动里）并提交；
 4. `git push && git push local`；
@@ -240,6 +240,6 @@ dsh-market 里的插件列表不是它自己维护的，而是每次打开时实
 |---|---|---|---|---|---|
 | `dsh-sidebar-notes` | 0.2.2 | 未发布 | 未提交 | 已收录 | GitHub + Forgejo |
 | `dsh-sidebar-editor` | 0.1.0 | 未发布 | 未提交 | 已收录 | GitHub + Forgejo |
-| `dsh-context-reminder` | 2026.11.24-1 | 未发布 | 未提交 | 已收录 | GitHub + Forgejo |
+| `dsh-context-reminder` | 2026.12.4-1 | 未发布 | 未提交 | 已收录 | GitHub + Forgejo |
 
 三个插件统一使用 GPLv3（`GPL-3.0-or-later`），`lib/` 随仓库提交，`github:` 与 `link:` 两种安装方式都可用。
