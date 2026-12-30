@@ -63,12 +63,12 @@
       },
       "versions": [
         {
-          "version": "2026.12.8-2",
-          "publishTimestamp": 1796697925,
+          "version": "2026.12.30-1",
+          "publishTimestamp": 1798599807,
           "source": {
             "type": "git",
             "url": "https://github.com/hm-dsh-plugins/dsh-context-reminder",
-            "commit": "78208fd06a4bd9727c6a37a6bc702a8e9aa33535"
+            "commit": "42e95ab81d87d85778e19274cd174cad8e6a538b"
           }
         }
       ]
@@ -138,12 +138,12 @@
       },
       "versions": [
         {
-          "version": "2026.12.5-1",
-          "publishTimestamp": 1796414622,
+          "version": "2026.12.30-1",
+          "publishTimestamp": 1798599807,
           "source": {
             "type": "git",
             "url": "https://github.com/hm-dsh-plugins/dsh-sidebar-editor",
-            "commit": "a12242f9aae9647eb0653da90de790dc55e2ccf7"
+            "commit": "03f9397b4ebb3bdaa520b9f8b20da2f04121111b"
           }
         }
       ]
