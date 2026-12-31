@@ -63,12 +63,12 @@
       },
       "versions": [
         {
-          "version": "2026.12.31-1",
-          "publishTimestamp": 1798722854,
+          "version": "2027.1.1-1",
+          "publishTimestamp": 1798745749,
           "source": {
             "type": "git",
             "url": "https://github.com/hm-dsh-plugins/dsh-context-reminder",
-            "commit": "fbc7dccd0e3ee6f3078754e1585918cf93e05e05"
+            "commit": "0e0341f8946d779c59132f58b88c1862dbec883f"
           }
         }
       ]
